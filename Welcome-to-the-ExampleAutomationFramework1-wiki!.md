@@ -1,0 +1,9 @@
+How to run
+- Install IntelliJ IDEA
+- Install JDK
+- Install Browser
+- Clone or download source code
+- Open project by IntelliJ
+![](https://gm1.ggpht.com/wf_osZ1FwUuaR-1yTB7QdrMo8P9RVpuWMX7wjlkciDU0BBgTITg882QBet7RT5VUbF_KJwOjv62hHaq1t7lBwhB9CSKxyXtMIinCWx3DDPVrz-BIcLP2SK8g2pojcZzwKi8UnxL2ytlw_9AT_X0EF8krdfjNN5sd8sTZMQQp5O41R6AXpaYGKd1WMoMHuv_atJfT1htJtkReeqAdD2Xo3fmqokLhNwdaDWKGzpB5AOB8GOVHxfPcLDXy1iMnA5_gnw5S2h0OYY8Dx7MJJwSln7Ojq5SwcwPXiYIIh613n5AeyKdAGsHzOCWx848ljsXu14vczcbgL_PyXyV1kN5wHzdN8f9xG9EUkvG9tmrpOTEmjUI5f7rIMfdvG4of83fs-mKe-ZJ6U43ZfKsB0tmAFBBEg0fv6N7CM3TtPphreoQEt2ohwlzGvQ5o7GUrdgyxvNQ6aHCHIbaMr385xBciy_-U-YdDc70KMgivxFMmJXqcPHoxqwk833kElu2RS9PnOtM6z1vYKD91l9oZEM6AflOPki-tiYmT-mncLgw5RJET4wKILIREY351WIt55xV5CdlYD4PfC-EJhlcYyAsm86aauLMW3uXBSbzwlNFaiwPKBvh6ycWcY78mNeg31PNtv_bEHnP5xwobVjO7883CtjyEO54aDqUvJJhDEeUNUPW8ywZWsPX45pD1kMFoce6QN1tlb2-T9I-D3DwzhVL7Owc4juSednejK1iqh2Y_yxAul_r8MCO3cRLvIVPz=s0-l75-ft-l75-ft)
+- On Maven, run install plugin (you can run clean plugin before to make sure the project is clean)
+![](https://mail.google.com/mail/u/0?ui=2&ik=65509cb3b7&attid=0.1&permmsgid=msg-a:r5483995379998199177&th=170b1e64c4f9f5b0&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ8o4mN9kmV2W6_G_EOH3DP2ZqHEDGSAZU9jPqfpCz0L4TfRTqgEWyrd3lwVGEOy7c9g3NIvTu-14vWRtEjsr3mxGiX3196ci1LBVRWJRDPeVLV1lbcvVQoPa4U&disp=emb&realattid=ii_k7gqcbnf0)
