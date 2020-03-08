@@ -4,4 +4,4 @@ Open at 'src/test/java/reports/excel'
 
 Excel Report
 
-<a href="https://ibb.co/10Lq3V4"><img src="https://i.ibb.co/wdRWTH2/Excel-Report.png" alt="Excel-Report" border="0"></a>
+<a href="https://ibb.co/w4RCGRF"><img src="https://i.ibb.co/KWX74Xp/Excel-Report-Chrome.png" alt="Excel-Report-Chrome" border="0"></a>
