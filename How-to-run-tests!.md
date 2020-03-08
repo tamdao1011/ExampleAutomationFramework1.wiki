@@ -1,4 +1,3 @@
-How to run
 - Install IntelliJ IDEA
 - Install JDK
 - Install Browser
